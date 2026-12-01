@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.json.tmp
+ledger*.json
+.DS_Store
+.nfs*
