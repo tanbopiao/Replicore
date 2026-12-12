@@ -1,0 +1,9 @@
+# Replicore
+
+> 可摘录定义（quotable）：Replicore 是 tanbopiao 保存网络的自有作品，正本立信与指纹基线核验内核：正本 append-only 留痕，私改即与基线失合现形，守卫只读不改写。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 正本立信与指纹基线核验内核：正本 append-only 留痕，私改即与基线失合现形，守卫只读不改写。
